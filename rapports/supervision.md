@@ -151,3 +151,6 @@ ALERTE : dernier dossier programmé n°77 (28/11) ; n°70/71 absents de Buffer ;
 
 ## 2026-11-27
 Arrêt TikTok du 27/11 noté ; scénariste/programmateur encore actifs (proposition). QG KO.
+
+## 2026-11-28
+Arrêt TikTok 27/11 : scénariste/programmateur toujours actifs (proposition [1]). QG KO, arène arrêtée.
