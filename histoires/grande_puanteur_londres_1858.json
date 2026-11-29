@@ -1,0 +1,55 @@
+{
+ "slug": "grande_puanteur_londres_1858",
+ "num": 97,
+ "source": "https://fr.wikipedia.org/wiki/Grande_Puanteur",
+ "caption": "#CapCut 📁 Dossier n°97 — L'odeur de la Tamise a paralysé le Parlement 🤢 Tu aurais supporté ça ? #histoire #londres #xixe #lesaviezvous #dossier",
+ "beats": [
+  {
+   "say": "En 1858, l'odeur de la Tamise paralyse le Parlement.",
+   "title": "L'odeur qui *paralyse.*",
+   "sub": "Le pire arrive après."
+  },
+  {
+   "say": "Tout Londres jette ses égouts dans le fleuve. L'été est brûlant.",
+   "title": "Été *1858.*",
+   "icon": "🤢"
+  },
+  {
+   "say": "Les députés accrochent des rideaux imbibés de chlorure de chaux."
+  },
+  {
+   "say": "Certains fuient la salle des séances, incapables de respirer."
+  },
+  {
+   "say": "Sauf que… à l'époque, on croit que l'odeur rend malade.",
+   "title": "Sauf que…",
+   "flash": true
+  },
+  {
+   "say": "C'est la théorie du miasme. Elle est fausse, mais elle fait peur.",
+   "title": "Théorie *du miasme.*",
+   "stamp": "Faux",
+   "stamp_at": 1.2
+  },
+  {
+   "say": "Résultat : le Parlement vote des travaux en dix-huit jours.",
+   "led": "18",
+   "led_sub": "jours pour voter"
+  },
+  {
+   "say": "L'ingénieur Bazalgette construit des centaines de kilomètres d'égouts.",
+   "title": "Bazalgette.",
+   "icon": "🚧"
+  },
+  {
+   "say": "Une partie sert encore aujourd'hui. Tu aurais voté les travaux ?",
+   "title": "Tu aurais *voté ?*",
+   "sub": "Oui · Non"
+  },
+  {
+   "say": "Abonne-toi, prochain dossier ce soir.",
+   "title": "*Abonne-toi.*",
+   "sub": "Prochain dossier ce soir 19h"
+  }
+ ]
+}

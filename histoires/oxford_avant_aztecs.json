@@ -1,0 +1,54 @@
+{
+ "slug": "oxford_avant_aztecs",
+ "num": 106,
+ "source": "https://fr.wikipedia.org/wiki/Université_d'Oxford",
+ "caption": "#CapCut 📁 Dossier n°106 — Oxford est plus vieille que l'empire aztèque 🎓 Ça change ta vision du temps ? #histoire #oxford #aztèques #lesaviezvous #dossier",
+ "beats": [
+  {
+   "say": "L'université d'Oxford existe avant l'empire aztèque.",
+   "title": "Plus vieille que les *Aztèques.*",
+   "sub": "Tu ne vas pas y croire."
+  },
+  {
+   "say": "Des cours y sont donnés dès mille quatre-vingt-seize.",
+   "title": "Oxford, *1096.*",
+   "icon": "🎓"
+  },
+  {
+   "say": "Tenochtitlan, la capitale aztèque, est fondée en 1325.",
+   "led": "229",
+   "led_sub": "ans d'écart"
+  },
+  {
+   "say": "Oxford a donc deux cent vingt-neuf ans d'avance."
+  },
+  {
+   "say": "Sauf que… l'empire aztèque naît encore plus tard, en 1428.",
+   "title": "Sauf que…",
+   "flash": true
+  },
+  {
+   "say": "Quand Cortés arrive en 1519, Oxford enseigne depuis plus de quatre siècles.",
+   "title": "Plus de *400 ans.*",
+   "stamp": "Vrai",
+   "stamp_at": 1.2
+  },
+  {
+   "say": "Et Oxford n'a même pas de date de fondation précise.",
+   "title": "Pas de *date* précise."
+  },
+  {
+   "say": "Le temps ne se range pas comme on le croit."
+  },
+  {
+   "say": "Ça change ta vision du temps ?",
+   "title": "Ça change *tout ?*",
+   "sub": "Oui · Non"
+  },
+  {
+   "say": "Abonne-toi, prochain dossier demain matin.",
+   "title": "*Abonne-toi.*",
+   "sub": "Prochain dossier demain 8h"
+  }
+ ]
+}

@@ -1,0 +1,55 @@
+{
+ "slug": "mansa_moussa_or_1324",
+ "num": 98,
+ "source": "https://fr.wikipedia.org/wiki/Moussa_Ier_du_Mali",
+ "caption": "#CapCut 📁 Dossier n°98 — Il a fait chuter le prix de l'or 👑 Tu aurais donné autant ? #histoire #mali #moyenage #lesaviezvous #dossier",
+ "beats": [
+  {
+   "say": "Cet homme a fait chuter le prix de l'or.",
+   "title": "Il fait *chuter* l'or.",
+   "sub": "Et c'est documenté."
+  },
+  {
+   "say": "Mansa Moussa, empereur du Mali, part pour La Mecque en 1324.",
+   "title": "Mansa Moussa, *1324.*",
+   "icon": "👑"
+  },
+  {
+   "say": "Selon les chroniqueurs, des dizaines de milliers de personnes le suivent.",
+   "led": "60000",
+   "led_sub": "personnes, selon les récits"
+  },
+  {
+   "say": "Au Caire, il distribue tant d'or que le cours s'effondre."
+  },
+  {
+   "say": "Sauf que… douze ans plus tard, l'or n'avait toujours pas retrouvé son prix.",
+   "title": "Sauf que…",
+   "flash": true
+  },
+  {
+   "say": "Il dépense tout et doit emprunter pour rentrer chez lui.",
+   "title": "Il doit *emprunter.*",
+   "icon": "💰"
+  },
+  {
+   "say": "Attention : ces chiffres viennent de chroniqueurs, pas de comptes précis.",
+   "title": "Chiffres *discutés.*",
+   "stamp": "Légende ?",
+   "stamp_at": 1.2
+  },
+  {
+   "say": "Mais une chose est sûre : le Mali devient célèbre jusqu'en Europe."
+  },
+  {
+   "say": "Tu aurais donné autant ?",
+   "title": "Tu aurais *donné ?*",
+   "sub": "Oui · Non"
+  },
+  {
+   "say": "Abonne-toi, prochain dossier demain matin.",
+   "title": "*Abonne-toi.*",
+   "sub": "Prochain dossier demain 8h"
+  }
+ ]
+}

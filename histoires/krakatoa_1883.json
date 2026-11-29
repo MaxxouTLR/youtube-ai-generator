@@ -1,0 +1,56 @@
+{
+ "slug": "krakatoa_1883",
+ "num": 101,
+ "source": "https://fr.wikipedia.org/wiki/Éruption_du_Krakatoa_en_1883",
+ "caption": "#CapCut 📁 Dossier n°101 — L'explosion s'est entendue à 4800 kilomètres 🌋 Tu l'aurais cru ? #histoire #volcan #xixe #lesaviezvous #dossier",
+ "beats": [
+  {
+   "say": "En 1883, une explosion s'entend à quatre mille huit cents kilomètres.",
+   "title": "Un bruit. *4800 km.*",
+   "sub": "Tu ne vas pas y croire."
+  },
+  {
+   "say": "Krakatoa, île volcanique d'Indonésie, le vingt-sept août 1883.",
+   "title": "Krakatoa, *1883.*",
+   "icon": "🌋"
+  },
+  {
+   "say": "On l'entend jusqu'à l'île Rodrigues, dans l'océan Indien.",
+   "led": "4800",
+   "led_sub": "kilomètres"
+  },
+  {
+   "say": "C'est l'un des sons les plus forts jamais rapportés.",
+   "title": "Le son *le plus fort.*"
+  },
+  {
+   "say": "Mais attendez. Le pire n'est pas le bruit.",
+   "title": "Mais attendez.",
+   "flash": true
+  },
+  {
+   "say": "Des tsunamis frappent les côtes voisines. Plus de trente-six mille morts.",
+   "led": "36000",
+   "led_sub": "victimes"
+  },
+  {
+   "say": "Les cendres montent à des dizaines de kilomètres de haut."
+  },
+  {
+   "say": "Pendant des mois, les couchers de soleil virent au rouge, partout dans le monde.",
+   "title": "Ciels *rouges.*",
+   "stamp": "Vrai",
+   "stamp_at": 1.2
+  },
+  {
+   "say": "Tu savais que le monde entier l'avait vu ?",
+   "title": "Tu *savais ?*",
+   "sub": "Oui · Non"
+  },
+  {
+   "say": "Abonne-toi, prochain dossier ce soir.",
+   "title": "*Abonne-toi.*",
+   "sub": "Prochain dossier ce soir 19h"
+  }
+ ]
+}

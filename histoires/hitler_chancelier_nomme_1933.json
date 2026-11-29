@@ -1,0 +1,55 @@
+{
+ "slug": "hitler_chancelier_nomme_1933",
+ "num": 105,
+ "source": "https://fr.wikipedia.org/wiki/Adolf_Hitler",
+ "caption": "#CapCut 📁 Dossier n°105 — Hitler n'a jamais gagné d'élection présidentielle 📜 Tu le savais ? #histoire #histoire #allemagne #lesaviezvous #dossier",
+ "beats": [
+  {
+   "say": "Hitler n'a jamais gagné d'élection présidentielle.",
+   "title": "Jamais *élu* président.",
+   "sub": "Personne ne t'en a parlé à l'école."
+  },
+  {
+   "say": "En 1932, il se présente contre Hindenburg et il perd.",
+   "title": "Il *perd,* en 1932."
+  },
+  {
+   "say": "Au second tour, il obtient environ trente-sept pour cent.",
+   "led": "37 %",
+   "led_sub": "au second tour"
+  },
+  {
+   "say": "Sauf que… le trente janvier 1933, il devient chancelier.",
+   "title": "Sauf que…",
+   "flash": true
+  },
+  {
+   "say": "C'est Hindenburg lui-même qui le nomme.",
+   "title": "Nommé,",
+   "icon": "📜"
+  },
+  {
+   "say": "Son parti n'a jamais eu la majorité absolue dans des élections libres."
+  },
+  {
+   "say": "Les conservateurs pensent pouvoir le contrôler. Ils se trompent.",
+   "title": "Grave erreur.",
+   "stamp": "Erreur",
+   "stamp_at": 1.2
+  },
+  {
+   "say": "En quelques mois, il supprime les libertés et les partis.",
+   "title": "Tout *bascule.*"
+  },
+  {
+   "say": "Tu connaissais ce fait ?",
+   "title": "Tu *savais ?*",
+   "sub": "Oui · Non"
+  },
+  {
+   "say": "Abonne-toi, prochain dossier ce soir.",
+   "title": "*Abonne-toi.*",
+   "sub": "Prochain dossier ce soir 19h"
+  }
+ ]
+}

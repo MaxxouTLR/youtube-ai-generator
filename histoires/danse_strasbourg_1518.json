@@ -1,0 +1,57 @@
+{
+ "slug": "danse_strasbourg_1518",
+ "num": 95,
+ "source": "https://fr.wikipedia.org/wiki/Épidémie_de_danse_de_1518",
+ "caption": "#CapCut 📁 Dossier n°95 — Une ville entière a dansé jusqu'à l'épuisement 💃 Maladie ou panique ? #histoire #strasbourg #moyenage #lesaviezvous #dossier",
+ "beats": [
+  {
+   "say": "Une femme danse pendant des jours sans s'arrêter.",
+   "title": "Elle *ne s'arrête* plus.",
+   "sub": "Attends la fin."
+  },
+  {
+   "say": "Strasbourg, juillet 1518. Elle s'appelle Frau Troffea.",
+   "title": "Strasbourg, *1518.*",
+   "icon": "💃"
+  },
+  {
+   "say": "En un mois, ils seraient environ quatre cents à danser.",
+   "led": "400",
+   "led_sub": "danseurs"
+  },
+  {
+   "say": "Sauf que… personne ne danse par plaisir.",
+   "title": "Sauf que…",
+   "flash": true
+  },
+  {
+   "say": "Les médecins ne trouvent aucune cause. Leur remède ? Danser encore plus.",
+   "title": "Le remède ? *Danser plus.*",
+   "icon": "🎻"
+  },
+  {
+   "say": "Les autorités paient des musiciens et construisent une scène.",
+   "title": "Une *scène* publique."
+  },
+  {
+   "say": "Selon les chroniques, certains tombent d'épuisement.",
+   "title": "Épuisés.",
+   "stamp": "Documenté",
+   "stamp_at": 1.2
+  },
+  {
+   "say": "Le pire ? Aujourd'hui encore, personne ne sait pourquoi.",
+   "title": "Cause *inconnue.*"
+  },
+  {
+   "say": "Maladie ou panique collective, tu penches pour quoi ?",
+   "title": "*Maladie* ou *panique ?*",
+   "sub": "Maladie · Panique"
+  },
+  {
+   "say": "Abonne-toi, prochain dossier ce soir.",
+   "title": "*Abonne-toi.*",
+   "sub": "Prochain dossier ce soir 19h"
+  }
+ ]
+}

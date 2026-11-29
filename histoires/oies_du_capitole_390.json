@@ -1,0 +1,52 @@
+{
+ "slug": "oies_du_capitole_390",
+ "num": 108,
+ "source": "https://fr.wikipedia.org/wiki/Oies_du_Capitole",
+ "caption": "#CapCut 📁 Dossier n°108 — Des oies auraient sauvé Rome 🏛️ Oies ou chiens ? #histoire #rome #antiquite #lesaviezvous #dossier",
+ "beats": [
+  {
+   "say": "Des oies ont sauvé Rome.",
+   "title": "Des *oies* sauvent Rome.",
+   "sub": "Attends la fin."
+  },
+  {
+   "say": "Vers 390 avant notre ère, les Gaulois assiègent le Capitole.",
+   "title": "Rome, *390 av. J.-C.*",
+   "icon": "🏛️"
+  },
+  {
+   "say": "Selon Tite-Live, ils escaladent la colline en pleine nuit."
+  },
+  {
+   "say": "Les sentinelles dorment. Même les chiens n'aboient pas.",
+   "title": "Même les chiens *dorment.*"
+  },
+  {
+   "say": "Sauf que… les oies sacrées de Junon sont éveillées.",
+   "title": "Sauf que…",
+   "flash": true
+  },
+  {
+   "say": "Elles crient. Manlius se réveille et repousse les Gaulois."
+  },
+  {
+   "say": "Selon la tradition, Rome punit les chiens et honore les oies.",
+   "title": "Honneur aux *oies.*",
+   "stamp": "Légende ?",
+   "stamp_at": 1.2
+  },
+  {
+   "say": "Les historiens doutent : l'épisode vient d'un récit tardif."
+  },
+  {
+   "say": "Tu fais plus confiance à une oie ou à un chien ?",
+   "title": "*Oies* ou *chiens ?*",
+   "sub": "Oies · Chiens"
+  },
+  {
+   "say": "Abonne-toi, prochain dossier demain matin.",
+   "title": "*Abonne-toi.*",
+   "sub": "Prochain dossier demain 8h"
+  }
+ ]
+}

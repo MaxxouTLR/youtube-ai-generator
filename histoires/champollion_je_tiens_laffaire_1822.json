@@ -1,0 +1,54 @@
+{
+ "slug": "champollion_je_tiens_laffaire_1822",
+ "num": 107,
+ "source": "https://fr.wikipedia.org/wiki/Jean-François_Champollion",
+ "caption": "#CapCut 📁 Dossier n°107 — Il déchiffre les hiéroglyphes puis s'effondre 🏺 Génie ou obsession ? #histoire #egypte #champollion #lesaviezvous #dossier",
+ "beats": [
+  {
+   "say": "Il déchiffre l'écriture des pharaons, puis s'évanouit.",
+   "title": "Il *s'effondre.*",
+   "sub": "Attends la fin."
+  },
+  {
+   "say": "Jean-François Champollion, Paris, septembre 1822.",
+   "title": "Champollion, *1822.*",
+   "icon": "🏺"
+  },
+  {
+   "say": "Il court chez son frère : « Je tiens l'affaire ! »"
+  },
+  {
+   "say": "Selon la légende, il s'évanouit et reste cinq jours au lit.",
+   "title": "Cinq jours *au lit.*",
+   "stamp": "Légende ?",
+   "stamp_at": 1.2
+  },
+  {
+   "say": "Sauf que… la pierre de Rosette est connue depuis 1799.",
+   "title": "Sauf que…",
+   "flash": true
+  },
+  {
+   "say": "Elle porte le même texte en trois écritures.",
+   "led": "3",
+   "led_sub": "écritures"
+  },
+  {
+   "say": "Il comprend que les hiéroglyphes notent des sons, pas seulement des images."
+  },
+  {
+   "say": "Il meurt dix ans plus tard, à quarante et un ans.",
+   "title": "Mort à *41 ans.*"
+  },
+  {
+   "say": "Génie ou obsession ?",
+   "title": "*Génie* ou *obsession ?*",
+   "sub": "Génie · Obsession"
+  },
+  {
+   "say": "Abonne-toi, prochain dossier ce soir.",
+   "title": "*Abonne-toi.*",
+   "sub": "Prochain dossier ce soir 19h"
+  }
+ ]
+}

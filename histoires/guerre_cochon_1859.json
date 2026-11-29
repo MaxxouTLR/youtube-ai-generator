@@ -1,0 +1,54 @@
+{
+ "slug": "guerre_cochon_1859",
+ "num": 96,
+ "source": "https://fr.wikipedia.org/wiki/Guerre_du_cochon",
+ "caption": "#CapCut 📁 Dossier n°96 — Un cochon a failli déclencher une guerre 🐖 Tu aurais tiré ? #histoire #usa #xixe #lesaviezvous #dossier",
+ "beats": [
+  {
+   "say": "Un cochon a failli déclencher une guerre.",
+   "title": "Un *cochon.* Une guerre.",
+   "sub": "Tu ne vas pas y croire."
+  },
+  {
+   "say": "Juin 1859, île de San Juan, entre Américains et Britanniques.",
+   "title": "San Juan, *1859.*",
+   "icon": "🐖"
+  },
+  {
+   "say": "Un fermier américain tue un cochon qui mange ses pommes de terre."
+  },
+  {
+   "say": "Le cochon appartenait à un Britannique, qui exige réparation.",
+   "title": "Un cochon *britannique.*"
+  },
+  {
+   "say": "Sauf que… l'armée américaine débarque, puis la marine britannique arrive.",
+   "title": "Sauf que…",
+   "flash": true
+  },
+  {
+   "say": "Face à face : des centaines de soldats et cinq navires de guerre.",
+   "led": "5",
+   "led_sub": "navires de guerre"
+  },
+  {
+   "say": "Heureusement, personne ne tire. La seule victime reste le cochon.",
+   "title": "Une seule *victime.*",
+   "stamp": "Vrai",
+   "stamp_at": 1.2
+  },
+  {
+   "say": "En 1872, un arbitre donne l'île aux Américains."
+  },
+  {
+   "say": "Pour un cochon, tu aurais tiré ?",
+   "title": "Tu aurais *tiré ?*",
+   "sub": "Oui · Non"
+  },
+  {
+   "say": "Abonne-toi, prochain dossier demain matin.",
+   "title": "*Abonne-toi.*",
+   "sub": "Prochain dossier demain 8h"
+  }
+ ]
+}

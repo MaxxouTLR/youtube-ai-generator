@@ -1,0 +1,54 @@
+{
+ "slug": "catacombes_paris_six_millions",
+ "num": 102,
+ "source": "https://fr.wikipedia.org/wiki/Catacombes_de_Paris",
+ "caption": "#CapCut 📁 Dossier n°102 — Six millions de morts dorment sous Paris 💀 Tu descendrais ? #histoire #paris #catacombes #lesaviezvous #dossier",
+ "beats": [
+  {
+   "say": "Sous Paris dorment six millions de morts.",
+   "title": "Sous Paris, *6 millions.*",
+   "sub": "Attends la fin."
+  },
+  {
+   "say": "Les Catacombes. À la fin du dix-huitième siècle, tout déborde.",
+   "title": "Sous *Paris.*",
+   "icon": "💀"
+  },
+  {
+   "say": "Les cimetières du centre sont pleins et l'odeur est insupportable."
+  },
+  {
+   "say": "En 1780, un mur du cimetière des Innocents s'effondre."
+  },
+  {
+   "say": "Sauf que… on ne peut plus enterrer personne en ville.",
+   "title": "Sauf que…",
+   "flash": true
+  },
+  {
+   "say": "Alors, la nuit, des chariots couverts emportent les ossements.",
+   "title": "Chariots *de nuit.*"
+  },
+  {
+   "say": "Ils sont déposés dans d'anciennes carrières, devenues ossuaire en 1786.",
+   "led": "6 M",
+   "led_sub": "de défunts"
+  },
+  {
+   "say": "Aujourd'hui, tu peux les visiter. Plus de morts que de Parisiens vivants.",
+   "title": "Visitable.",
+   "stamp": "Vrai",
+   "stamp_at": 1.2
+  },
+  {
+   "say": "Tu descendrais là-dessous ?",
+   "title": "Tu *descendrais ?*",
+   "sub": "Oui · Jamais"
+  },
+  {
+   "say": "Abonne-toi, prochain dossier demain matin.",
+   "title": "*Abonne-toi.*",
+   "sub": "Prochain dossier demain 8h"
+  }
+ ]
+}

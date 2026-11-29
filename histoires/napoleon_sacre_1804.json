@@ -1,0 +1,53 @@
+{
+ "slug": "napoleon_sacre_1804",
+ "num": 104,
+ "source": "https://fr.wikipedia.org/wiki/Sacre_de_Napoléon_Ier",
+ "caption": "#CapCut 📁 Dossier n°104 — Napoléon se couronne lui-même devant le pape 👑 Audace ou orgueil ? #histoire #napoleon #notredame #lesaviezvous #dossier",
+ "beats": [
+  {
+   "say": "Napoléon prend la couronne et se couronne lui-même.",
+   "title": "Il se *couronne* seul.",
+   "sub": "Tu ne vas pas y croire."
+  },
+  {
+   "say": "Notre-Dame, deux décembre 1804.",
+   "title": "Sacre, *1804.*",
+   "icon": "👑"
+  },
+  {
+   "say": "Le pape Pie VII a fait le voyage depuis Rome pour l'occasion."
+  },
+  {
+   "say": "Tout le monde s'attend à ce qu'il couronne l'empereur."
+  },
+  {
+   "say": "Sauf que… Napoléon saisit la couronne et la pose lui-même.",
+   "title": "Sauf que…",
+   "flash": true
+  },
+  {
+   "say": "Puis il couronne Joséphine de ses propres mains.",
+   "title": "Joséphine.",
+   "icon": "👸"
+  },
+  {
+   "say": "Le pape reste assis, réduit à bénir la scène."
+  },
+  {
+   "say": "Le message est clair : il ne doit son pouvoir à personne.",
+   "title": "Il ne doit *rien* à personne.",
+   "stamp": "Vrai",
+   "stamp_at": 1.2
+  },
+  {
+   "say": "Audace ou orgueil, qu'en penses-tu ?",
+   "title": "*Audace* ou *orgueil ?*",
+   "sub": "Audace · Orgueil"
+  },
+  {
+   "say": "Abonne-toi, prochain dossier demain matin.",
+   "title": "*Abonne-toi.*",
+   "sub": "Prochain dossier demain 8h"
+  }
+ ]
+}

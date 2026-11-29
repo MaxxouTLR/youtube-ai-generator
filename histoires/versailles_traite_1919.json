@@ -1,0 +1,54 @@
+{
+ "slug": "versailles_traite_1919",
+ "num": 103,
+ "source": "https://fr.wikipedia.org/wiki/Traité_de_Versailles_(1919)",
+ "caption": "#CapCut 📁 Dossier n°103 — Cinq ans jour pour jour après Sarajevo 🕊️ Une paix juste ou une revanche ? #histoire #versailles #guerre #lesaviezvous #dossier",
+ "beats": [
+  {
+   "say": "Cinq ans, jour pour jour, après Sarajevo : la paix.",
+   "title": "Même jour, *cinq ans après.*",
+   "sub": "Le pire arrive après."
+  },
+  {
+   "say": "Vingt-huit juin 1914 : l'archiduc François-Ferdinand est assassiné.",
+   "title": "28 juin *1914.*",
+   "icon": "🔫"
+  },
+  {
+   "say": "Vingt-huit juin 1919 : le traité est signé à Versailles.",
+   "led": "5 ANS",
+   "led_sub": "jour pour jour"
+  },
+  {
+   "say": "Dans la galerie des Glaces, là où l'Empire allemand est né en 1871."
+  },
+  {
+   "say": "Sauf que… ce lieu n'a rien d'un hasard.",
+   "title": "Sauf que…",
+   "flash": true
+  },
+  {
+   "say": "La France y voit une revanche symbolique.",
+   "title": "Une *revanche.*"
+  },
+  {
+   "say": "Les Allemands jugent le traité humiliant et doivent payer de lourdes réparations."
+  },
+  {
+   "say": "Pour beaucoup d'historiens, il nourrit la rancœur qui mène à 1939.",
+   "title": "Rancœur.",
+   "stamp": "Débattu",
+   "stamp_at": 1.2
+  },
+  {
+   "say": "Une paix juste ou une revanche ?",
+   "title": "*Juste* ou *revanche ?*",
+   "sub": "Juste · Revanche"
+  },
+  {
+   "say": "Abonne-toi, prochain dossier ce soir.",
+   "title": "*Abonne-toi.*",
+   "sub": "Prochain dossier ce soir 19h"
+  }
+ ]
+}

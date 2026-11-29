@@ -1,0 +1,57 @@
+{
+ "slug": "treve_noel_1914",
+ "num": 100,
+ "source": "https://fr.wikipedia.org/wiki/Trêve_de_Noël",
+ "caption": "#CapCut 📁 Dossier n°100 — Des ennemis ont posé les armes à Noël 🎄 Tu aurais posé ton arme ? #histoire #guerre #noel #lesaviezvous #dossier",
+ "beats": [
+  {
+   "say": "Noël 1914. Des ennemis sortent des tranchées.",
+   "title": "Noël *1914.*",
+   "sub": "Et c'est documenté."
+  },
+  {
+   "say": "Front de l'Ouest, nuit du vingt-quatre décembre.",
+   "title": "Front de l'*Ouest.*",
+   "icon": "🎄"
+  },
+  {
+   "say": "Côté allemand, on pose des bougies et on chante Stille Nacht."
+  },
+  {
+   "say": "Côté britannique, on répond en chantant."
+  },
+  {
+   "say": "Sauf que… ils sortent sans armes et se serrent la main.",
+   "title": "Sauf que…",
+   "flash": true
+  },
+  {
+   "say": "Ils échangent du tabac, des cigarettes et des boutons d'uniforme.",
+   "title": "Tabac et *boutons.*"
+  },
+  {
+   "say": "Par endroits, ils jouent même au football.",
+   "title": "Du *football.*",
+   "stamp": "Documenté",
+   "stamp_at": 1.2
+  },
+  {
+   "say": "Les années suivantes, les états-majors interdisent ces trêves."
+  },
+  {
+   "say": "La guerre dure encore presque quatre ans.",
+   "led": "4 ANS",
+   "led_sub": "de guerre encore"
+  },
+  {
+   "say": "Tu aurais posé ton arme ?",
+   "title": "Tu aurais *posé* ton arme ?",
+   "sub": "Oui · Non"
+  },
+  {
+   "say": "Abonne-toi, prochain dossier demain matin.",
+   "title": "*Abonne-toi.*",
+   "sub": "Prochain dossier demain 8h"
+  }
+ ]
+}
