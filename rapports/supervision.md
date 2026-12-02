@@ -157,3 +157,6 @@ Arrêt TikTok 27/11 : scénariste/programmateur toujours actifs (proposition [1]
 
 ## 2026-11-30
 Dérive : scénariste a écrit n°101-108 le 29/11 malgré l'arrêt du 27/11 ; programmateur n'a rien programmé (OK). Proposition [1] toujours en attente. QG KO, arène arrêtée.
+
+## 2026-12-02
+TikTok arrêté depuis le 27/11 : scénariste, analyste et programmateur toujours actifs (proposition [1] en attente). Dernier n° écrit : 108. QG KO, arène arrêtée. Runs GitHub visibles : tous réussis.
