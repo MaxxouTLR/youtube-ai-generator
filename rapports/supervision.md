@@ -1,8 +1,4 @@
-﻿# Supervision des agents Â« Dossiers d'Histoire Â»
-
-## 2026-11-23 (superviseur unique)
-- ⚠️ Planning : plus aucun créneau Buffer après 21/11 ; programmateur 23/11 en 'running' bloqué ?
-- ⚠️ 9 JSON hérités sans num.
+# Supervision des agents Â« Dossiers d'Histoire Â»
 
 ## 2026-11-21 (superviseur unique)
 - ⚠️ Planning : dernier créneau Buffer 21/11 8h (n°63) ; n°58-63 absents de Buffer le 20/11 ; dernière date JSON ≈ 29/11.
