@@ -1,9 +1,5 @@
 # Supervision des agents Â« Dossiers d'Histoire Â»
 
-## 2026-11-21 (superviseur unique)
-- ⚠️ Planning : dernier créneau Buffer 21/11 8h (n°63) ; n°58-63 absents de Buffer le 20/11 ; dernière date JSON ≈ 29/11.
-- ⚠️ 9 JSON hérités sans num (déjà signalé).
-
 ## 2026-11-19 (superviseur unique)
 - ⚠️ Planning : dernier créneau Buffer 21/11 8h (n°63) ; programmateur lancé 19/11 08h45 mais planning_tiktok.md inchangé depuis le 17/11 -> à vérifier.
 - ✅ 80 JSON, dernière date 29/11 ; 9 JSON hérités sans num (déjà signalé).
@@ -156,3 +152,6 @@ Dérive : scénariste a écrit n°101-108 le 29/11 malgré l'arrêt du 27/11 ; p
 
 ## 2026-12-02
 TikTok arrêté depuis le 27/11 : scénariste, analyste et programmateur toujours actifs (proposition [1] en attente). Dernier n° écrit : 108. QG KO, arène arrêtée. Runs GitHub visibles : tous réussis.
+
+## 2026-12-03
+TikTok arrêté depuis le 27/11 : scénariste, analyste et programmateur toujours actifs (proposition [1] en attente). Dernier n° écrit : 108. QG KO, arène arrêtée. Derniers runs GitHub réussis.
