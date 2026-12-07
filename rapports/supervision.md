@@ -100,32 +100,14 @@
 - âš ï¸ Couverture Ã©crite : derniÃ¨re date 08/11 19h (nÂ°38), +6 j < 7 â†’ ALERTE (scÃ©nariste en cours de rattrapage).
 - Analyste en pause crÃ©dits (dÃ©sactivÃ© depuis le 26/10). Bon sens : JSON valides, aucun num en double ; toujours 9 JSON hÃ©ritÃ©s sans num/lÃ©gende (karansebes/onoda gardent un _Remy.mp4, non repris par le programmateur ce matin).
 
-## 2026-10-25 21:45
-- âš ï¸ Erreurs QG (niveau 3, github) : 1 run en Ã©chec sur les 10 derniers â†’ c'est Â« Daily YouTube videos Â» (main, 25/10 16:04), suivi de succÃ¨s ; le workflow demo-fr est vert. STATUT : ALERTE.
-- âš ï¸ ExÃ©cutions : beacons-libraire (dim. 18h10) Ã‰CHOUÃ‰ â€” Â« session limit Â» Ã  18:09, page Beacons non mise Ã  jour. ScÃ©nariste 10h âœ… (nÂ°37â€“38 poussÃ©s). Analyste et Newsletter ont eu un rattrapage hors planning Ã  18:04 aussi tombÃ© sur la limite (pas une exÃ©cution due ; 1ers passages prÃ©vus 27/10 et 29/10). Programmateur : 1er passage demain 26/10 9h.
-- âœ… Rendu GitHub : les 28 dossiers nÂ°11â€“38 non publiÃ©s ont leur <slug>_Remy.mp4 (nÂ°37â€“38 rendus 17:09) ; derniers runs demo-fr en succÃ¨s.
-- âœ… Couverture planning : derniÃ¨re date programmÃ©e Buffer 30/10 19h (nÂ°20), +5 j ; derniÃ¨re date Ã©crite 08/11 19h (nÂ°38), +14 j.
-- âœ… FraÃ®cheur : pas encore de rapport analyste (1er passage 27/10) â€” normal ; brouillon newsletters/2026-10-25.md prÃ©sent.
-- âš ï¸ Bon sens : toujours 9 JSON hÃ©ritÃ©s sans "num" ni lÃ©gende Â« #CapCut ðŸ“ Dossier nÂ° Â» ; karansebes/onoda ont encore un _Remy.mp4 (+ tiktok_*.mp4) â†’ risque de doublon au programmateur demain 9h. JSON valides, aucun num en double, vidÃ©os toutes > 1 Mo.
-
-## 2026-10-24 21:45
-- âœ… ExÃ©cutions : aucune exÃ©cution prÃ©vue n'a encore eu lieu (tÃ¢ches crÃ©Ã©es rÃ©cemment ; 1ers passages : scÃ©nariste 25/10, programmateur 26/10, analyste 27/10, newsletter 29/10) â€” rien de manquÃ©.
-- âœ… Rendu GitHub : les 26 dossiers nÂ°11â€“36 non publiÃ©s ont leur demo_out/<slug>_Remy.mp4.
-- âœ… Couverture planning : derniÃ¨re date programmÃ©e 07/11 19h (nÂ°36), soit +14 j ; derniÃ¨re date Ã©crite 07/11 (+14 j).
-- âœ… FraÃ®cheur : pas encore de rapport analyste ni de newsletter (1res exÃ©cutions 27/10 et 29/10) â€” normal.
-- âš ï¸ Bon sens : 9 JSON hÃ©ritÃ©s sans "num" ni lÃ©gende Â« #CapCut ðŸ“ Dossier nÂ° Â» (concile_cadaverique_897, deux_17_octobre, guerre_emeus_1932, joconde_1911, karansebes_1788, melasse_boston_1919, onoda_1974, operation_mincemeat_1943, tulipomanie_1637) ; karansebes/onoda ont encore un _Remy.mp4 â†’ risque que le programmateur les reprogramme en doublon lundi. JSON valides, aucun num en double, vidÃ©os toutes > 1 Mo.
-
 ## 2026-11-18 (superviseur-general)
 Planning Buffer jusqu'au 21/11 08:00 (nÂ°63), JSON jusqu'au nÂ°80 (~29/11) : OK. 80 JSON valides, aucun num en double, MP4 > 1 Mo. Programmateur (16/11), analyste (17/11), scÃ©nariste (15/11) passÃ©s. Rien Ã  signaler.
-
 
 ## 2026-11-19 soir (superviseur-general)
 Planning Buffer toujours jusqu'au 21/11 08:00 (n°63) : ALERTE <2 j. 80 JSON, MP4 présents. Programmateur passé 19/11 08h45 sans mise à jour du planning.
 
 ## 2026-11-20 soir (superviseur-general)
 Planning : n°60-63 notés absents de Buffer le 20/11 par l'analyste, dernier créneau 21/11 : ALERTE. 80 JSON, dernier écrit 15/11. Analyste passé 20/11.
-
-
 
 ## 2026-11-23 soir (superviseur unique)
 - ALERTE planning : dernière date programmée = n°71 le 25/11 08:00 (< 2 jours) ; n°72-94 écrits, prochain programmateur jeu 26/11.
