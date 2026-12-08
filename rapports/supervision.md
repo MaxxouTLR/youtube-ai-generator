@@ -1,5 +1,9 @@
 # Supervision des agents Â« Dossiers d'Histoire Â»
 
+## 2026-12-08 16h40 (superviseur unique)
+- ✅ Arrêt TikTok du 27/11 respecté : rien de programmé après le n°77.
+- ⚠️ QG injoignable et arène arrêtée (niveau 3) ; proposition [1] (désactiver les agents dossiers) sans réponse.
+
 ## 2026-11-19 (superviseur unique)
 - ⚠️ Planning : dernier créneau Buffer 21/11 8h (n°63) ; programmateur lancé 19/11 08h45 mais planning_tiktok.md inchangé depuis le 17/11 -> à vérifier.
 - ✅ 80 JSON, dernière date 29/11 ; 9 JSON hérités sans num (déjà signalé).
@@ -141,5 +145,3 @@ TikTok arrêté depuis le 27/11 : scénariste, analyste et programmateur toujour
 ## 2026-12-06
 TikTok arrêté depuis le 27/11 ; scénariste (dim 06/12) a tourné sans rien écrire ni pousser. Propositions [1] et [2] toujours sans réponse. QG KO, arène arrêtée. Aucun nouveau dossier depuis le 29/11.
 
-## 2026-12-07
-Arrêt TikTok du 27/11 respecté (programmateur du 07/12 : rien programmé). Runs GitHub YouTube réussis. QG KO, arène arrêtée. Propositions [1] et [2] sans réponse.
