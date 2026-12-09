@@ -145,3 +145,6 @@ TikTok arrêté depuis le 27/11 : scénariste, analyste et programmateur toujour
 ## 2026-12-06
 TikTok arrêté depuis le 27/11 ; scénariste (dim 06/12) a tourné sans rien écrire ni pousser. Propositions [1] et [2] toujours sans réponse. QG KO, arène arrêtée. Aucun nouveau dossier depuis le 29/11.
 
+
+## 2026-12-09
+TikTok arrêté depuis le 27/11 ; analyste a tourné le 08/12, aucun nouveau dossier. Propositions [1] [2] [3] sans réponse. QG KO, arène arrêtée.
