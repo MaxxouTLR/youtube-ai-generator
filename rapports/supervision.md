@@ -1,5 +1,9 @@
 # Supervision des agents Â« Dossiers d'Histoire Â»
 
+## 2026-12-10 22h40 (superviseur unique)
+- ✅ Arrêt TikTok du 27/11 respecté : rien de programmé.
+- ⚠️ QG injoignable et arène arrêtée (niveau 3) ; proposition [1] (désactiver les agents dossiers) sans réponse.
+
 ## 2026-12-10 18h45 (superviseur unique, rattrapage du 09/12)
 - ✅ Arrêt TikTok du 27/11 respecté : le programmateur du 10/12 n'a rien programmé.
 - ⚠️ QG injoignable et arène arrêtée (niveau 3) ; proposition [1] (désactiver les agents dossiers) sans réponse.
