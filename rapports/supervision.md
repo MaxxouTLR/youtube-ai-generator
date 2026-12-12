@@ -1,5 +1,8 @@
 # Supervision des agents Â« Dossiers d'Histoire Â»
 
+## 2026-12-12 9h (superviseur unique, passage du 11/12)
+TikTok arrêté : scénariste et programmateur désactivés le 11/12, analyste encore actif (proposition [1]). Workflow YouTube quotidien désactivé volontairement. QG KO, arène arrêtée.
+
 ## 2026-12-10 22h40 (superviseur unique)
 - ✅ Arrêt TikTok du 27/11 respecté : rien de programmé.
 - ⚠️ QG injoignable et arène arrêtée (niveau 3) ; proposition [1] (désactiver les agents dossiers) sans réponse.
@@ -143,10 +146,3 @@ Dérive : scénariste a écrit n°101-108 le 29/11 malgré l'arrêt du 27/11 ; p
 
 ## 2026-12-02
 TikTok arrêté depuis le 27/11 : scénariste, analyste et programmateur toujours actifs (proposition [1] en attente). Dernier n° écrit : 108. QG KO, arène arrêtée. Runs GitHub visibles : tous réussis.
-
-## 2026-12-03
-TikTok arrêté depuis le 27/11 : scénariste, analyste et programmateur toujours actifs (proposition [1] en attente). Dernier n° écrit : 108. QG KO, arène arrêtée. Derniers runs GitHub réussis.
-
-## 2026-12-04
-TikTok arrêté depuis le 27/11 : scénariste, analyste et programmateur toujours actifs (proposition [1] en attente ; scénariste prévu dim 06/12). QG KO, arène arrêtée. 4 derniers runs GitHub vérifiés réussis.
-
