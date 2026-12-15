@@ -145,3 +145,6 @@ TikTok arrÃªtÃ© (volontaire) : scÃ©nariste et programmateur dÃ©sactivÃ©s, analys
 
 ## 2026-12-14
 TikTok arrÃªtÃ© (volontaire) : scÃ©nariste et programmateur dÃ©sactivÃ©s, analyste OK le 11/12. Proposition [1] en attente. QG KO, arÃ¨ne arrÃªtÃ©e. Runs GitHub visibles : tous rÃ©ussis.
+
+## 2026-12-15
+Scénariste/programmateur désactivés volontairement ; analyste relancé par le planificateur le 15/12 16h. QG et arène toujours arrêtés (hors périmètre TikTok).
