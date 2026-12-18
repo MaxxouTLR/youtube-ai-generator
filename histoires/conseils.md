@@ -1,9 +1,7 @@
-# Conseils de l'analyste (15/12/2026, source Buffer)
+# Conseils de l'analyste (18/12/2026, source Buffer)
 
-Rappel : dossiers arrêtés depuis le 27/11 ; conseils à appliquer seulement en cas de reprise.
-
-1. **Durée** : viser 25-30 s ; les vidéos de 25-28 s retiennent 15-23 % de la durée contre 4-7 % au-delà de 50 s.
-2. **Accroche** : fait improbable / ironie historique (n°76 : 7,57 s, meilleur dossier) ; éviter les personnages seuls sans enjeu.
-3. **Identification** : l'accroche « tes amis seront les derniers à croire en toi » fait 8,78 % d'engagement ; formuler les dossiers avec un enjeu personnel pour le spectateur.
-4. **Rétention** : objectif 10 s jamais atteint (max 7,57 s) ; placer le twist dans les 3 premières secondes.
-5. **Commentaires** : ≤ 2 par vidéo ; tester une question fermée simple en fin de vidéo et mesurer l'effet.
+1. Format : rester à 25-30 s ; c'est là que le % de durée vue est le plus haut (moyenne ≈ 27 % sur 9 vidéos), les formats de plus de 50 s tombaient à 4-7 %.
+2. Sujets : privilégier une scène concrète et narrative (« Mom », « Job » : 39-42 % de la durée vue, > 10 s) plutôt qu'une maxime abstraite (« Tomorrow » 18 %).
+3. Accroches : les phrases d'identification directe (« Your friends will be the last… », « If you feel the most tired… ») donnent 8-9 % d'engagement mais peu de rétention ; les combiner avec une mini-histoire dans les 3 premières secondes.
+4. Commentaires : l'appel « Comment VIDEO » ne génère presque rien (2 commentaires en 7 jours) ; tester une question fermée (« 1 ou 2 ») à l'écran, ou l'abandonner.
+5. À éviter : les accroches « Tomorrow » / « Room » (18-22 %, engagement < 4 %). Aucun nouveau dossier d'histoire depuis l'arrêt du 27/11 : rien à recommander côté sujets historiques.
