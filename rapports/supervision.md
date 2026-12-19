@@ -1,5 +1,9 @@
 # Supervision des agents Â« Dossiers d'Histoire Â»
 
+## 2026-12-19 22h40 (superviseur unique)
+- OK : arret TikTok du 27/11 respecte, rien a programmer ; analyste actif (18/12).
+- ALERTE : QG injoignable, arene arretee (niveau 3), inchange ; propositions [1]-[2] sans reponse.
+
 ## 2026-12-10 18h45 (superviseur unique, rattrapage du 09/12)
 - ✅ Arrêt TikTok du 27/11 respecté : le programmateur du 10/12 n'a rien programmé.
 - ⚠️ QG injoignable et arène arrêtée (niveau 3) ; proposition [1] (désactiver les agents dossiers) sans réponse.
@@ -147,4 +151,4 @@ TikTok arrêté (volontaire) : scénariste et programmateur désactivés, analys
 TikTok arrêté (volontaire) : scénariste et programmateur désactivés, analyste OK le 11/12. Proposition [1] en attente. QG KO, arène arrêtée. Runs GitHub visibles : tous réussis.
 
 ## 2026-12-15
-Sc�nariste/programmateur d�sactiv�s volontairement ; analyste relanc� par le planificateur le 15/12 16h. QG et ar�ne toujours arr�t�s (hors p�rim�tre TikTok).
+Sc�nariste/programmateur d�sactiv�s volontairement ; analyste relanc� par le planificateur le 15/12 16h. QG et ar�ne toujours arr�t�s (hors p�rim�tre TikTok).
