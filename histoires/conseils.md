@@ -1,7 +1,7 @@
-# Conseils de l'analyste (18/12/2026, source Buffer)
+# Conseils de l'analyste (22/12/2026, source Buffer, données au 22/12 00h12)
 
-1. Format : rester à 25-30 s ; c'est là que le % de durée vue est le plus haut (moyenne ≈ 27 % sur 9 vidéos), les formats de plus de 50 s tombaient à 4-7 %.
-2. Sujets : privilégier une scène concrète et narrative (« Mom », « Job » : 39-42 % de la durée vue, > 10 s) plutôt qu'une maxime abstraite (« Tomorrow » 18 %).
-3. Accroches : les phrases d'identification directe (« Your friends will be the last… », « If you feel the most tired… ») donnent 8-9 % d'engagement mais peu de rétention ; les combiner avec une mini-histoire dans les 3 premières secondes.
-4. Commentaires : l'appel « Comment VIDEO » ne génère presque rien (2 commentaires en 7 jours) ; tester une question fermée (« 1 ou 2 ») à l'écran, ou l'abandonner.
-5. À éviter : les accroches « Tomorrow » / « Room » (18-22 %, engagement < 4 %). Aucun nouveau dossier d'histoire depuis l'arrêt du 27/11 : rien à recommander côté sujets historiques.
+1. Format : continuer le format « histoire » court (~22 s) du lot du 21/12 : 44 % et 35 % de durée vue, contre 18 à 44 % pour les vidéos de 25-30 s du 15 au 17/12. Seulement 2 vidéos mesurées : à confirmer.
+2. Accroches : un chiffre concret avec un choix (« 40 people in January. 1 in April. Be that one. ») : 818 vues, 3 partages, 7,09 % d'engagement.
+3. Rétention : ouvrir sur une scène ou une image concrète (la pierre : 9,99 s ; « Mom » : 11,12 s) et garder la chute pour la fin.
+4. À éviter : la maxime abstraite « Tomorrow » (18 % de durée vue) ; l'appel « Comment VIDEO » ne génère presque pas de commentaires (2 sur 9 vidéos).
+5. Aucun dossier d'histoire depuis l'arrêt du 27/11 : rien à recommander sur les sujets historiques.
